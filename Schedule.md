@@ -1,0 +1,2 @@
+Welcome to the Action-Health-Dashboard wiki!
+### You can set up a scheduled job (using a cron job or a GitHub Action) to periodically update the dashboard by re-running the javascript code to fetch the latest GitHub Actions status.
